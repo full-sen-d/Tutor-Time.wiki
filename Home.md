@@ -1,12 +1,13 @@
 **Welcome to the Tutor-Time wiki!**
 **Sprint Planning**
+
+
 **Team Members:**
 Sloan - Present
 Ben - Present
 <center><img src = https://i.postimg.cc/JnhPj7wm/tenor.gif></center>
 
-**Agenda: **
-
+**Agenda:**
 1. Stand up meeting where we brainstormed our ideas and what social media we should create
 2. Asses roles 
 3. Plan what we are going to do in further classes.
