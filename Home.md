@@ -1,6 +1,5 @@
 Welcome to the Tutor-Time wiki!
- 
-![teamwork makes the dream work gif](https://tenor.com/view/parks-and-rec-rob-lowe-chris-traeger-adam-scott-ben-wyatt-gif-4607993) 
+ <img src = https://i.postimg.cc/JnhPj7wm/tenor.gif>
 Sloan - Scrum Master/Creator/Developer
 Ben - Product Owner/Writer
 
