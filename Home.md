@@ -3,6 +3,7 @@
 
 
 **Team Members:**
+
 Sloan - Present
 Ben - Present
 <center><img src = https://i.postimg.cc/JnhPj7wm/tenor.gif></center>
@@ -14,5 +15,6 @@ Ben - Present
 4. Begin layout for the website 
 
 **Assigning Roles:**
+
 Sloan: Scrum Master/Creator/Developer
 Ben: Product Owner/Writer
