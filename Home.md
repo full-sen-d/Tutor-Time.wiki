@@ -19,5 +19,12 @@ Ben: Scrum Master
 
 [Scrum 2](https://github.com/full-sen-d/Tutor-Time/wiki/Scrum-2)
 
+**Dates:**
+
+Sprint Planning: April 4, 2019
+
+Scrum 1: April 8, 2019
+
+Scrum: April 10, 2019
 
 
