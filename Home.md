@@ -13,5 +13,11 @@ Ben: Scrum Master
 
 **### OUR PAGES:**
 
+[Sprint Planning ](https://github.com/full-sen-d/Tutor-Time/wiki/Sprint-Planning)
+
+[Scrum 1](https://github.com/full-sen-d/Tutor-Time/wiki/Scrum-1)
+
+[Scrum 2](https://github.com/full-sen-d/Tutor-Time/wiki/Scrum-2)
+
 
 
