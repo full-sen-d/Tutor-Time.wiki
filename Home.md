@@ -1,6 +1,6 @@
-# ** WELCOME TO THE FULL SEND WIKI!!!!!**
+#  WELCOME TO THE FULL SEND WIKI!!!!!
 
-## ** THE FULL SEND MEMBERS**
+##  THE FULL SEND MEMBERS
 
 SLOAN THE SLAYER SOBIE 
 
@@ -11,7 +11,7 @@ Sloan: Product Owner!
 Ben: Scrum Master
 
 
-### * OUR PAGES:**
+###  OUR PAGES:
 
 [Sprint Planning ](https://github.com/full-sen-d/Tutor-Time/wiki/Sprint-Planning)
 
