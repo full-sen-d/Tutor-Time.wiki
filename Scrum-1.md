@@ -1,6 +1,7 @@
 # Scrum 1:
 
 ## Outline
+
 Attendees: 
 
 Sloan
@@ -16,7 +17,12 @@ Stand up meeting
 
 
 Sloan to create programming, website
-Ben starts on presentation, user stories, burndown chart, wiki![]
+
+
+Ben: user stories, burndown chart, wiki![]
+
+
+[User Stories](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit)
 
 
 Burndown Chart 
