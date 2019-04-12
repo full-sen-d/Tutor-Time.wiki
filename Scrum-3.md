@@ -24,11 +24,17 @@ Ben:
 
 **Status Report:**
 
-Sloan - Started Game 
+Sloan 
 
-Both - Created a home page
+- Started Game 
 
-Ben: - Added Slides to Presentation
+Both 
+
+- Created a home page
+
+Ben: 
+
+- Added Slides to Presentation
 
 - Has an idea for commercial
 
@@ -37,5 +43,6 @@ Ben: - Added Slides to Presentation
 Both: All user stories still in process
 
 
+Burndown Chart
 
-
+![](https://i.postimg.cc/SxhCmSJ7/Screen-Shot-2019-04-12-at-9-09-47-AM.png)
