@@ -22,4 +22,4 @@ Ben starts on presentation, user stories, burndown chart, wiki![]
 
 Burndown Chart 
 
-(https://i.postimg.cc/tCnB4b3S/Screen-Shot-2019-04-10-at-2-33-39-PM.png)
+![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg)
