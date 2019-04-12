@@ -25,6 +25,9 @@ Sprint Planning: April 4, 2019
 
 Scrum 1: April 8, 2019
 
-Scrum: April 10, 2019
+Scrum 2: April 10, 2019
+
+Scrum 3: April 12, 2019
+
 
 
