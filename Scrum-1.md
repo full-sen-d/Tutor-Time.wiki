@@ -14,7 +14,6 @@ Agenda:
 
 Stand up meeting
 
-![](https://i.postimg.cc/Kv38ft1g/Photo-on-2019-04-08-at-12-15-PM-1.jpg)
 
 Sloan to create programming, website
 Ben starts on presentation, user stories, burndown chart, wiki![]
@@ -22,4 +21,4 @@ Ben starts on presentation, user stories, burndown chart, wiki![]
 
 Burndown Chart 
 
-![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg)
+![](https://i.postimg.cc/pLLGPJ9B/Screen-Shot-2019-04-12-at-9-20-10-AM.png)
