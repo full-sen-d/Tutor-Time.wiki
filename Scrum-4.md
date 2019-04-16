@@ -1,0 +1,44 @@
+**Attendees: **
+
+Sloan and Ben 
+
+Absent 
+
+None
+
+
+**Agenda: **
+
+
+Stand Up Meeting
+
+Talked and partners agreed that Ben will work on more code while keeping his usual roles to help Sloan.
+
+Sloan - User Stories 
+
+Ben - Wiki, Presentations
+
+Both - Website
+
+![](https://i.postimg.cc/J7219rj7/IMG-2184.jpg)
+
+**Status Report **
+
+- Mostly Done coding and website is finishing 
+
+- Have completed a few user stories  
+
+- Started a few slides on presentations 
+
+
+Today's Work
+
+Ben - Complete wiki and work on the presentation
+
+Sloan - Made the second screen on the website 
+
+Both - Finished two user stories
+
+Burndown Chart:
+
+
