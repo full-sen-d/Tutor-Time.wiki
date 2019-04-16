@@ -4,7 +4,7 @@ Ben
 
 Sloan
 
-**Absent: **
+**Absent:**
 
 None
 
