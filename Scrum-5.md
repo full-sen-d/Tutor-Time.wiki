@@ -33,7 +33,7 @@ Sloan - Finish comment section of the website
 
 Ben - Finish homepage of the website
 
-Today'sys Work**
+Today's Work**
 
 [User Stories ](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit)
 
