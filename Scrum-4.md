@@ -1,4 +1,4 @@
-**Attendees: **
+**Attendees:**
 
 Sloan and Ben 
 
@@ -7,7 +7,7 @@ Absent
 None
 
 
-**Agenda: **
+**Agenda:**
 
 
 Stand Up Meeting
@@ -22,7 +22,7 @@ Both - Website
 
 ![](https://i.postimg.cc/J7219rj7/IMG-2184.jpg)
 
-**Status Report **
+**Status Report**
 
 - Mostly Done coding and website is finishing 
 
@@ -31,7 +31,7 @@ Both - Website
 - Started a few slides on presentations 
 
 
-Today's Work
+**Today's Work**
 
 Ben - Complete wiki and work on the presentation
 
@@ -39,12 +39,13 @@ Sloan - Made the second screen on the website
 
 Both - Finished two user stories
 
-Burndown Chart:
+
+**Burndown Chart:**
 
 
 ![](https://i.postimg.cc/TwpVVq3D/Screen-Shot-2019-04-18-at-11-38-14-AM.png)
 
 
-Below are other User Stories that are still in the process
+_Below are other User Stories that are still in the process_
 
 https://i.postimg.cc/25xccwY9/Screen-Shot-2019-04-18-at-11-41-52-AM.png 
