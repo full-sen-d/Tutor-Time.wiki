@@ -42,3 +42,7 @@ Both - Finished two user stories
 Burndown Chart:
 
 
+![](https://i.postimg.cc/TwpVVq3D/Screen-Shot-2019-04-18-at-11-38-14-AM.png)
+
+
+https://i.postimg.cc/zXSgRPFQ/Screen-Shot-2019-04-18-at-11-38-30-AM.png 
