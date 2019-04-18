@@ -1,4 +1,4 @@
-Attendees:
+![](https://i.postimg.cc/ZqFbw1Ck/IMG-2192.png)Attendees:
 
 Ben 
 
