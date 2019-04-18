@@ -9,9 +9,9 @@ Sloan
 None 
 
 
-**Agenda: **
+**Agenda:**
 
-**Stand up meeting:**
+_Stand up meeting:_
 
 Ben - Homepage of the website, wiki
 
