@@ -40,3 +40,10 @@ Ben - Finish homepage of the website
 [Presentation](https://docs.google.com/presentation/d/1ZM0CZJwXOGm553IGy0Elg-e7LosNELyUr1d2dRH7zBQ/edit)
 
 
+
+Burndown Chart: 
+
+![](https://i.postimg.cc/SsDbY9x3/Screen-Shot-2019-04-18-at-12-18-14-PM.png)
+
+![](https://i.postimg.cc/Zqx1XNpn/Screen-Shot-2019-04-18-at-12-18-20-PM.png)
+
