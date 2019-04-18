@@ -45,5 +45,6 @@ Burndown Chart:
 ![](https://i.postimg.cc/TwpVVq3D/Screen-Shot-2019-04-18-at-11-38-14-AM.png)
 
 
+Below are other User Stories that are still in the process
 
 https://i.postimg.cc/25xccwY9/Screen-Shot-2019-04-18-at-11-41-52-AM.png 
