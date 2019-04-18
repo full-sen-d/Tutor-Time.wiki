@@ -1,4 +1,4 @@
-![](https://i.postimg.cc/ZqFbw1Ck/IMG-2192.png)Attendees:
+Attendees:
 
 Ben 
 
@@ -19,6 +19,5 @@ Sloan - Comment part of the section
 
 Both - Presentation, User Stories, Film Commercial 
 
-https://i.postimg.cc/ZqFbw1Ck/IMG-2192.png 
-
+![](https://i.postimg.cc/ZqFbw1Ck/IMG-2192.png)
 
