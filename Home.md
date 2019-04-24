@@ -23,6 +23,8 @@ Ben: Scrum Master
 
 [Scrum 4](https://github.com/full-sen-d/Tutor-Time/wiki/Scrum-4)
 
+[Scrum 5](https://i.postimg.cc/m2FBGmk2/Screen-Shot-2019-04-24-at-3-25-12-PM.png)
+
 **Dates:**
 
 Sprint Planning: April 4, 2019
