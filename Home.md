@@ -37,3 +37,4 @@ Scrum 4: April 16, 2019
 
 Scrum 5: April 18, 2019
 
+Scrum 6: April 24, 2019
