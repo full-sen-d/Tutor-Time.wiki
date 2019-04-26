@@ -1,28 +1,18 @@
-# Scrum 1:
+***Attendees:*** 
 
-## Outline
+* Sloan 
+* Ben 
 
-Attendees: 
-
-Sloan 
-Ben 
-
-Absent:
+***Absent:***
 
 None
 
-Agenda:
-
-Stand up meeting
-
-
-Sloan to create programming, website
+***Agenda:***
+* Stand up meeting
+* Sloan to continue programming and finish at least 1 user story
+* Ben make more user stories (click [here](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit) to see them), complete burndown chart, update wiki!
 
 
-Ben: user stories, burndown chart, wiki![]
-
-
-[User Stories](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit)
 
 
 Burndown Chart 
