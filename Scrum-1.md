@@ -12,7 +12,7 @@ None
 * Delegate tasks for class
 * Plan what needs to be accomplished when we are outside of class
 
-***Goals***
+***Goals:***
 * Sloan 
   * continue programming
   * finish at least 1 user story
@@ -21,9 +21,6 @@ None
   * work on making user stories(click [here](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit) to see them), to see them 
   * finish making burn-down chart 
   * update wiki
-
-
-
 
 ***Burndown Chart***
 
