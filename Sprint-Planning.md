@@ -1,7 +1,6 @@
 
-**Welcome to the Tutor-Time wiki!**
 
-**Sprint Planning**
+# Sprint Planning
 
 
 **Team Members:**
