@@ -18,6 +18,7 @@ Ben - Present
 **Assigning Roles:**
 
 Sloan: Scrum Master/Coder/Developer
+
 Ben: Product Owner/Tester
 
 **Sprint Backlog:**
