@@ -1,8 +1,8 @@
 **Attendees**:
 
-Ben
+* Ben
 
-Sloan
+* Sloan
 
 **Absent:**
 
@@ -10,18 +10,18 @@ None
 
 **Agenda:**
 
-**Stand Up Meeting**
-
-* Discuss what was completed, last class
+* Discuss what was completed, last class/week
 * Discuss user stories 
-* Discuss presentation
+* Plan presentation
+* Delegate tasks
+* Discuss what we will do this week 
 
 **Status Report**
 Ben: Made burndown chart and finished all user stories
 Sloan: Began to work on the website and started coding
 Ben: Started presentation and created ideas for demo commercial
 
-**Today's Work:**
+**Today's Goals:**
 
 Ben: Cut down ideas for demo commercial, organized wiki page and added slides to presentations
 Sloan: Looking for the best ways to make the website look the best and created code.
