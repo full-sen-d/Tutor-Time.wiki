@@ -12,7 +12,7 @@ None
 * Delegate tasks for class
 * Plan what needs to be accomplished when we are outside of class
 
-**Goals:**
+**Today's Goals:**
 * Sloan 
   * continue programming
   * finish at least 1 user story
