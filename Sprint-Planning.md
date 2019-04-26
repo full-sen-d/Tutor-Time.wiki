@@ -1,10 +1,13 @@
 ### Welcome to our sprint planning page!
 
-**Team Members:**
+***Attendees:***
 
-Sloan - Present
+* Sloan 
+* Ben 
 
-Ben - Present
+***Absent:***
+
+None
 <center><img src = https://i.postimg.cc/JnhPj7wm/tenor.gif></center>
 
 **Agenda:**
