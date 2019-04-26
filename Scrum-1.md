@@ -4,7 +4,7 @@
 
 Attendees: 
 
-Sloan
+Sloan 
 Ben 
 
 Absent:
