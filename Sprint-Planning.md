@@ -1,4 +1,4 @@
-###Welcome to our sprint planning page
+### Welcome to our sprint planning page
 
 **Team Members:**
 
