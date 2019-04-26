@@ -1,18 +1,18 @@
-***Attendees:*** 
+**Attendees:**
 
 * Sloan 
 * Ben 
 
-***Absent:***
+**Absent:**
 
 None
 
-***Agenda:***
+**Agenda:**
 * Stand up meeting
 * Delegate tasks for class
 * Plan what needs to be accomplished when we are outside of class
 
-***Goals:***
+**Goals:**
 * Sloan 
   * continue programming
   * finish at least 1 user story
@@ -21,6 +21,6 @@ None
   * work on making user stories(click [here](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit) to see them), to see them 
   * update wiki
 
-***Burndown Chart:***
+**Burndown Chart:**
 
 ![](https://i.postimg.cc/pLLGPJ9B/Screen-Shot-2019-04-12-at-9-20-10-AM.png)
