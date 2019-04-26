@@ -1,5 +1,6 @@
-<body background-color: navy;>
+
 **Welcome to the Tutor-Time wiki!**
+
 **Sprint Planning**
 
 
