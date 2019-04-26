@@ -19,7 +19,6 @@ None
   * work on css 
 * Ben 
   * work on making user stories(click [here](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit) to see them), to see them 
-  * finish making burn-down chart 
   * update wiki
 
 ***Burndown Chart:***
