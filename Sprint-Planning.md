@@ -1,11 +1,11 @@
 ### Welcome to our sprint planning page!
 
-***Attendees:***
+**Attendees:**
 
 * Sloan 
 * Ben 
 
-***Absent:***
+**Absent:**
 
 None
 <center><img src = https://i.postimg.cc/JnhPj7wm/tenor.gif></center>
