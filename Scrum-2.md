@@ -17,7 +17,6 @@ None
 * Discuss presentation
 
 **Status Report**
-
 Ben: Made burndown chart and finished all user stories
 Sloan: Began to work on the website and started coding
 Ben: Started presentation and created ideas for demo commercial
