@@ -20,12 +20,6 @@ Ben - Present
 Sloan: Scrum Master/Coder/Developer
 Ben: Product Owner/Tester
 
-Sprint Backlog
-
-
-User Stories 
-Task
-Sprint Backlog 
-
+**Sprint Backlog**
 
 ![](https://i.postimg.cc/8khv48xS/Screen-Shot-2019-04-08-at-9-24-54-PM.png )
