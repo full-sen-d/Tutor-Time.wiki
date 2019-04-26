@@ -1,3 +1,4 @@
+<body background-color: navy;>
 **Welcome to the Tutor-Time wiki!**
 **Sprint Planning**
 
@@ -24,3 +25,4 @@ Ben: Product Owner/Tester
 **Sprint Backlog:**
 
 ![](https://i.postimg.cc/8khv48xS/Screen-Shot-2019-04-08-at-9-24-54-PM.png )
+</body>
