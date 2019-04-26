@@ -6,9 +6,9 @@ SLOAN THE SLAYER SOBIE
 
 BEN SMOOTH BOY CAPOMBASSIS
 
-Sloan: Product Owner!
+Sloan: Product Owner/Coder
 
-Ben: Scrum Master
+Ben: Scrum Master/Tester
 
 
 ###  OUR PAGES:
