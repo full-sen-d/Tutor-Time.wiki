@@ -11,19 +11,22 @@ None
 
 **Agenda:**
 
-_ - Have Stand up meeting_
+- Have Stand up meeting
 
-Ben 
+Ben:
 
 - Homepage of the website, wiki
 
-Sloan - Comment part of the section
+Sloan:
+
+ - Comment part of the section
 
 Both 
 
 - Presentation, User Stories, Film Commercial 
 
 **Assignments: **
+
 
 Both - Film Commercial, Complete Website, Presentation
 
