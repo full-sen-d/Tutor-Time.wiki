@@ -37,5 +37,6 @@ Ben: Started presentation and created ideas for demo commercial
   * Add buttons to navigate between webpages
   * Complete at least 1 user story 
 
-**Burndown Chart:**
+**Sprint Backlog:**
+
 ![](https://i.postimg.cc/vBLtV8qM/Screen-Shot-2019-04-10-at-2-42-25-PM.png )
