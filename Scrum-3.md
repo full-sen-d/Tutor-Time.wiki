@@ -16,7 +16,7 @@ Sloan
 
 - Improve Wiki
 
- ** Today's Goals **
+** Today's Goals**
 
 Ben:
 
@@ -27,7 +27,7 @@ Ben:
 - Work on Commercial and create props 
 
 
-**Stand UP Metting **
+**Stand UP Metting**
 
 ![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg) 
 
