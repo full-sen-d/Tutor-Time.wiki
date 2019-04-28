@@ -8,12 +8,6 @@ Sloan
 
 **Agenda:**
 
-
-![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg) 
-
-
-Ben: 
-
 - Work on Presentations
 
 - Find Idea For Commercial
@@ -21,6 +15,21 @@ Ben:
 - Burndown Chart 
 
 - Improve Wiki
+
+** Today's Goals **
+
+Ben:
+
+- Work on presentations
+
+- Make wikis better
+
+- Work on Commercial and create props 
+
+
+
+![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg) 
+
 
 **Status Report:**
 
@@ -40,7 +49,11 @@ Ben:
 
 - Improve Wikis 
 
-Both: All user stories still in process
+
+Both: 
+
+
+All user stories still in process
 
 
 Burndown Chart
