@@ -6,7 +6,7 @@ Ben
 
 Sloan 
 
-**Agenda:**
+**Agenda**
 
 - Work on Presentations
 
@@ -32,7 +32,7 @@ Ben:
 ![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg) 
 
 
-**Status Report:**
+**Status Report**
 
 Sloan 
 
