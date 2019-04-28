@@ -54,7 +54,7 @@ Ben - Finish homepage of the website
 We are going to one of each other's house and completing all our user stories over the long weekend. 
 
 
-**Burndown Chart: **
+**Sprint Backlog:**
 
 ![](https://i.postimg.cc/SsDbY9x3/Screen-Shot-2019-04-18-at-12-18-14-PM.png)
 
