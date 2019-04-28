@@ -11,7 +11,7 @@ None
 
 **Agenda:**
 
-_Stand up meeting:
+_ - Have Stand up meeting_
 
 Ben 
 
@@ -41,6 +41,7 @@ Ben - Finish homepage of the website
 
 - Work on Presentations 
 
+**Stand up meeting**
 
 ![](https://i.postimg.cc/ZqFbw1Ck/IMG-2192.png)
 
