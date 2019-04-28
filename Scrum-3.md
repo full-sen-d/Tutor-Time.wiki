@@ -16,7 +16,7 @@ Sloan
 
 - Improve Wiki
 
-** Today's Goals **
+ ** Today's Goals **
 
 Ben:
 
@@ -57,6 +57,6 @@ Both:
 All user stories still in process
 
 
-Burndown Chart
+**Burndown Chart**
 
 ![](https://i.postimg.cc/SxhCmSJ7/Screen-Shot-2019-04-12-at-9-09-47-AM.png)
