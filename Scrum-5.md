@@ -11,19 +11,17 @@ None
 
 **Agenda:**
 
-_Stand up meeting:_
+_Stand up meeting:
 
-Ben - Homepage of the website, wiki
+Ben 
+
+- Homepage of the website, wiki
 
 Sloan - Comment part of the section
 
-Both - Presentation, User Stories, Film Commercial 
+Both 
 
-![](https://i.postimg.cc/ZqFbw1Ck/IMG-2192.png)
-
-
-We are going to one of each other's house and completing all our user stories over the long weekend. 
-
+- Presentation, User Stories, Film Commercial 
 
 **Assignments: **
 
@@ -35,10 +33,21 @@ Ben - Finish homepage of the website
 
 **Today's Work**
 
-[User Stories ](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit)
+- Completed more user stories
 
-[Presentation](https://docs.google.com/presentation/d/1ZM0CZJwXOGm553IGy0Elg-e7LosNELyUr1d2dRH7zBQ/edit)
+- Filmed commercial
 
+- Finish Website a few bugs were found
+
+- Work on Presentations 
+
+
+![](https://i.postimg.cc/ZqFbw1Ck/IMG-2192.png)
+
+
+**Extra Work **
+
+We are going to one of each other's house and completing all our user stories over the long weekend. 
 
 
 Burndown Chart: 
