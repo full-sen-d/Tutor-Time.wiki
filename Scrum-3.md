@@ -16,7 +16,7 @@ Sloan
 
 - Improve Wiki
 
-** Today's Goals**
+ **Today's Goals**
 
 Ben:
 
