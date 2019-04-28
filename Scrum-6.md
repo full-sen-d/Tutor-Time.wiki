@@ -1,33 +1,52 @@
-Attendees:
+**Attendees:**
 
 Sloan 
 
 Ben 
 
-Absent:
+**Absent:**
 
 None
 
-Agenda: 
+**Agenda: **
 
-Both - 
+Both: 
 
-Work on Presentation
+- Work on Presentation
 
-Sloan - 
+Sloan:
 
-Finish User Stories 
+- Finish User Stories 
 
-Fix on bugs on code
+- Fix on bugs on code
 
-Ben 
+Ben: 
 
-Wiki 
+- Wiki 
 
-Finish Demo Commerical 
+- Finish Editing Demo Commerical 
+
+**Stand UP Meeting **
 
 ![](https://i.postimg.cc/4xXMFnRQ/IMG-2239.jpg)
 
+**Today's Work:**
+
+Ben 
+
+- Finish Editing Commercial
+
+- Almost Done Presentation
+
+Sloan 
+
+- Fixed all bugs in website 
+
+Both 
+
+- Completing All User Stories
+
+**Note**
 
 Going last in presentation but will be prepared
 
