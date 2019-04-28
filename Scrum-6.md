@@ -26,7 +26,7 @@ Ben:
 
 - Finish Editing Demo Commerical 
 
-**Stand UP Meeting **
+**Stand UP Meeting**
 
 ![](https://i.postimg.cc/4xXMFnRQ/IMG-2239.jpg)
 
