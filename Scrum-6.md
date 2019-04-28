@@ -36,15 +36,18 @@ Ben
 
 - Finish Editing Commercial
 
-- Almost Done Presentation
+- Wiki and Improved All Wikis 
 
 Sloan 
 
 - Fixed all bugs in website 
 
-Both 
-
 - Completing All User Stories
+
+Both
+
+- Almost Finish Presentation 
+
 
 **Note**
 
