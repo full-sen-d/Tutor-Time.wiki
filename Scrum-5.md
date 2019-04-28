@@ -49,12 +49,12 @@ Ben - Finish homepage of the website
 ![](https://i.postimg.cc/ZqFbw1Ck/IMG-2192.png)
 
 
-**Extra Work **
+**Extra Work**
 
 We are going to one of each other's house and completing all our user stories over the long weekend. 
 
 
-Burndown Chart: 
+**Burndown Chart: **
 
 ![](https://i.postimg.cc/SsDbY9x3/Screen-Shot-2019-04-18-at-12-18-14-PM.png)
 
