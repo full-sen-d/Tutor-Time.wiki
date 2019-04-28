@@ -47,7 +47,7 @@ Sloan - Made the second screen on the website
 Both - Finished two user stories
 
 
-**Burndown Chart:**
+**Sprint Backlog:**
 
 
 ![](https://i.postimg.cc/TwpVVq3D/Screen-Shot-2019-04-18-at-11-38-14-AM.png)
