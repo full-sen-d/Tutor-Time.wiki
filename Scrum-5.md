@@ -25,7 +25,7 @@ Both
 
 - Presentation, User Stories, Film Commercial 
 
-**Assignments: **
+**Assignments:**
 
 
 Both - Film Commercial, Complete Website, Presentation
