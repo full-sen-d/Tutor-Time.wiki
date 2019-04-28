@@ -2,23 +2,29 @@
 
 Sloan and Ben 
 
-Absent 
+**Absent** 
 
 None
 
-
 **Agenda:**
 
+- Stand Up Meeting
 
-Stand Up Meeting
+- Talked and partners agreed that Ben will work on more code while keeping his usual roles to help Sloan.
 
-Talked and partners agreed that Ben will work on more code while keeping his usual roles to help Sloan.
+Sloan:
 
-Sloan - Code and User Stories 
+ - Code and User Stories 
 
-Ben - Wiki, Presentations
+Ben: 
+
+- Wiki 
+
+- Presentations
 
 Both - Website
+
+**Stand UP Meeting **
 
 ![](https://i.postimg.cc/J7219rj7/IMG-2184.jpg)
 
@@ -28,7 +34,8 @@ Both - Website
 
 - Have completed a few user stories  
 
-- Started a few slides on presentations 
+- Started a few slides on presentations
+ 
 
 
 **Today's Work**
