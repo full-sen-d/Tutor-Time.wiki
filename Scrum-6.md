@@ -54,7 +54,7 @@ Both
 Going last in presentation but will be prepared
 
 
-**Burndown Chart**
+**Sprint Backlog**
 
 ![](https://i.postimg.cc/YSxtsj96/Screen-Shot-2019-04-24-at-3-25-07-PM.png)
 
