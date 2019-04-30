@@ -12,6 +12,10 @@ None
 * Delegate tasks for class
 * Plan what needs to be accomplished when we are outside of class
 
+**Stand Up Meeting**
+
+![](https://i.postimg.cc/RhwZZ92X/Screen-Shot-2019-04-30-at-1-15-43-PM.png)
+
 **Today's Goals:**
 * Sloan 
   * continue programming
