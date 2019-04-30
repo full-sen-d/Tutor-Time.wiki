@@ -1,4 +1,4 @@
-#  WELCOME TO THE FULL SEND WIKI!!!!!
+WELCOME TO THE FULL SEND WIKI!!!!!
 
 ##  THE FULL SEND MEMBERS
 
@@ -26,6 +26,10 @@ Ben: Scrum Master/Tester
 [Scrum 5](https://i.postimg.cc/m2FBGmk2/Screen-Shot-2019-04-24-at-3-25-12-PM.png)
 
 [Scrum 6 ](https://github.com/full-sen-d/Tutor-Time/wiki/Scrum-6)
+
+[Sprint Retrospective ](https://github.com/full-sen-d/Tutor-Time/wiki/Sprint-Retrospective)
+
+[Sprint Review](https://github.com/full-sen-d/Tutor-Time/wiki/Sprint-Review)
 
 **Dates:**
 
