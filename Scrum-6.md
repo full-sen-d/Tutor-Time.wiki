@@ -9,45 +9,30 @@ Ben
 None
 
 **Agenda:**
+* discuss progress in the past week
+* assign roles for presentation
+
+**Today's Goals**
 
 Both: 
 
-- Work on Presentation
+- Practice presentation 
 
 Sloan:
 
-- Finish User Stories 
+* Finish User Stories 
+* Fix on bugs on code
+* work on presentation 
 
-- Fix on bugs on code
 
 Ben: 
 
-- Wiki 
-
-- Finish Editing Demo Commerical 
+* Update wiki 
+* Finish Editing Demo Commerical 
 
 **Stand UP Meeting**
 
 ![](https://i.postimg.cc/4xXMFnRQ/IMG-2239.jpg)
-
-**Today's Work:**
-
-Ben 
-
-- Finish Editing Commercial
-
-- Wiki and Improved All Wikis 
-
-Sloan 
-
-- Fixed all bugs in website 
-
-- Completing All User Stories
-
-Both
-
-- Almost Finish Presentation 
-
 
 **Note**
 
