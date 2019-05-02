@@ -16,14 +16,7 @@ None
 **Stand Up Meeting**
 
 ![](https://i.postimg.cc/J7219rj7/IMG-2184.jpg)
-
-**Status Report**
-
-* User story completion on track
-* Presentation completion on track
-* Wiki up to date
  
-
 
 **Today's Work**
 
