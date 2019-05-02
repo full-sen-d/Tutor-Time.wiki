@@ -8,13 +8,13 @@ Sloan
 
 **Agenda**
 
-- Work on Presentations
+* Work on Presentations
 
-- Finalize commercial idea
+* Finalize commercial idea
 
-- Burndown Chart 
+* Burndown Chart 
 
-- Improve Wiki
+* Improve Wiki
 
 **Stand uP Meeting**
 
