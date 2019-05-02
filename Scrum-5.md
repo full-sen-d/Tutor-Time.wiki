@@ -24,14 +24,14 @@ Sloan:
 
 Both 
 
-* Presentation, User Stories, Film Commercial 
+* Presentation, Film Commercial 
 
 **Assignments:**
 
 
-Both - Film Commercial, Complete Website, Presentation
+Both - Film Commercial, Presentation
 
-Sloan - Finish comment section of the website
+Sloan - Finish website, presentation
 
 Ben - Finish homepage of the website
 
