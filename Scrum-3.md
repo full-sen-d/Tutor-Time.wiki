@@ -33,6 +33,7 @@ Both:
 Ben: 
 * Finalized commercial idea
 * Wiki is up to date
+* work on website homepage
 
 
 
