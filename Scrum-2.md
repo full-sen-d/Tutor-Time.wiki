@@ -28,8 +28,7 @@ None
 
 Ben: Started presentation and created ideas for demo commercial
 
-**Today's Goals:**
-* Ben
+**Scrum's Goals:**
   * Make ideas for demo commercial
   * Organize and edit wiki page 
   * Begin work on the power point
