@@ -11,19 +11,20 @@ None
 
 **Agenda:**
 
-- Have Stand up meeting
+* Have Stand up meeting
 
 Ben:
 
-- Homepage of the website, wiki
+* Homepage of the website, wiki
 
 Sloan:
 
- - Comment part of the section
+ * Continue work on CSS 
+ * 
 
 Both 
 
-- Presentation, User Stories, Film Commercial 
+* Presentation, User Stories, Film Commercial 
 
 **Assignments:**
 
@@ -36,13 +37,13 @@ Ben - Finish homepage of the website
 
 **Today's Work**
 
-- Completed more user stories
+* Completed more user stories
 
-- Filmed commercial
+* Filmed commercial
 
-- Finish Website a few bugs were found
+* Finish Website a few bugs were found
 
-- Work on Presentations 
+* Work on Presentations 
 
 **Stand up meeting**
 
