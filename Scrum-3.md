@@ -24,13 +24,18 @@ Sloan
 ![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg) 
 
 
-**Today's Goals**
+**Status Report**
+ 
+Sloan:
+* User stories completed is on track
+* Basic website is completed
+
+Both: 
+* Presentation work is on track
 
 Ben: 
-
-* Make script for commercial
-
-* update wiki 
+* Finalized commercial idea
+* Wiki is up to date
 
 
 
