@@ -1,13 +1,12 @@
 **Attendees**:
 
-Ben 
+* Ben 
 
-Sloan
+* Sloan
 
 **Absent**: 
 
 None 
-
 
 **Agenda:**
 
@@ -16,14 +15,14 @@ None
 * Asses time span remaining
 
 **Today's Goals**
-Ben:
 
+Ben:
 * Update wiki
-*check for bugs in the website 
+* check for bugs in the website 
+
 
 Sloan:
-
- * work on individual subject chat forums
+ * work on individual subject chat forums/complete user story
  * work on presentation
  
 
@@ -31,16 +30,6 @@ Both
 
 * Film Commercial 
 
-
-**Today's Work**
-
-* Completed more user stories
-
-* Filmed commercial
-
-* Finish Website a few bugs were found
-
-* Work on Presentations 
 
 **Stand up meeting**
 
