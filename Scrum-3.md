@@ -10,7 +10,7 @@ Sloan
 
 - Work on Presentations
 
-- Find Idea For Commercial
+- Finalize commercial idea
 
 - Burndown Chart 
 
@@ -20,14 +20,14 @@ Sloan
 
 Ben:
 
-- Work on presentations
+- Work on presentation
 
-- Make wikis better
+- Update/improve wiki 
 
 - Work on Commercial and create props 
 
 
-**Stand UP Metting**
+**Stand UP Meeting**
 
 ![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg) 
 
@@ -36,25 +36,18 @@ Ben:
 
 Sloan 
 
-- Started Game 
+* Basic website has been made
 
 Both 
 
-- Created a home page
+* Worked on presentation
 
 Ben: 
 
-- Added Slides to Presentation
+* Has an idea for commercial
 
-- Has an idea for commercial
+* Wiki is up to date
 
-- Improve Wikis 
-
-
-Both: 
-
-
-All user stories still in process
 
 
 **Sprint Backlog**
