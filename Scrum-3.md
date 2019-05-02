@@ -18,35 +18,19 @@ Sloan
 
  **Today's Goals**
 
-Ben:
-
-- Work on presentation
-
-- Update/improve wiki 
-
-- Work on Commercial and create props 
-
 
 **Stand UP Meeting**
 
 ![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg) 
 
 
-**Status Report**
-
-Sloan 
-
-* Basic website has been made
-
-Both 
-
-* Worked on presentation
+**Today's Goals**
 
 Ben: 
 
-* Has an idea for commercial
+* Make script for commercial
 
-* Wiki is up to date
+* update wiki 
 
 
 
