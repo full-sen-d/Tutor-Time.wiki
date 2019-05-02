@@ -21,7 +21,7 @@ Ben:
 
 
 Sloan:
- * work on individual subject chat forums/complete user story
+ * Work on individual subject chat forums/complete user story
  
 
 Both 
