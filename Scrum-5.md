@@ -15,12 +15,12 @@ None
 
 Ben:
 
-* Homepage of the website, wiki
+* Update wiki
 
 Sloan:
 
- * Continue work on CSS 
- * 
+ * Continue work on CSS
+ 
 
 Both 
 
