@@ -44,5 +44,3 @@ Going last in presentation but will be prepared
 ![](https://i.postimg.cc/YSxtsj96/Screen-Shot-2019-04-24-at-3-25-07-PM.png)
 
 
-![](https://i.postimg.cc/m2FBGmk2/Screen-Shot-2019-04-24-at-3-25-12-PM.png)
-
