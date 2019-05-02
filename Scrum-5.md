@@ -12,29 +12,25 @@ None
 **Agenda:**
 
 * Have Stand up meeting
-* Continue work on various assignments
+* Update assignments
+* Asses time span remaining
 
+**Today's Goals**
 Ben:
 
 * Update wiki
+*check for bugs in the website 
 
 Sloan:
 
  * work on individual subject chat forums
+ * work on presentation
  
 
 Both 
 
-* Presentation, Film Commercial 
+* Film Commercial 
 
-**Assignments:**
-
-
-Both - Film Commercial, Presentation
-
-Sloan - Finish website, presentation
-
-Ben - Finish homepage of the website
 
 **Today's Work**
 
