@@ -18,17 +18,17 @@ None
 
 Ben:
 * Update wiki
-* check for bugs in the website 
 
 
 Sloan:
  * work on individual subject chat forums/complete user story
- * work on presentation
  
 
 Both 
 
-* Film Commercial 
+* Film Commercial  
+* work on the presentation
+* Fix website bugs
 
 
 **Stand up meeting**
