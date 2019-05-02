@@ -18,9 +18,9 @@ None
 
 **Today's Goals:**
 * Sloan 
-  * continue programming
+  * Implement Mr.Hoel's Original Code
   * finish at least 1 user story
-  * work on css 
+  * Make home page
 * Ben 
   * work on making user stories(click [here](https://docs.google.com/document/d/14xIJGXUgsVQVslG3bTM7kYbTMr5AghtoOVxtvdjNUUI/edit) to see them)
   * update wiki
