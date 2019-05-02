@@ -20,13 +20,14 @@ None
 * Ben
   * Finished making burndown chart
   * Complete creating user stories
-  * Wiki is updated 
+  * update wiki
+  * Begin work on presentation  
+  * brainstorm ideas for demo commercial
 * Sloan 
-  * Implemented Mr.Hoel's originial code
+  * Finish 1 user story
   * made multiple webpages and there is a broad layout of the website
   * Assisted Ben with wiki 
-
-Ben: Started presentation and created ideas for demo commercial
+  * Begin work on presentation
 
 **Scrum's Goals:**
   * Make ideas for demo commercial
