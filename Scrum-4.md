@@ -8,34 +8,36 @@ None
 
 **Agenda:**
 
-- Stand Up Meeting
+* Stand Up Meeting
+* Assign tasks
+* Discuss how far we have come and how much time we have left 
 
-- Talked and partners agreed that Ben will work on more code while keeping his usual roles to help Sloan.
 
-Both - Website
-
-**Stand UP Meeting **
+**Stand Up Meeting**
 
 ![](https://i.postimg.cc/J7219rj7/IMG-2184.jpg)
 
 **Status Report**
 
-- Mostly Done coding and website is finishing 
-
-- Have completed a few user stories  
-
-- Started a few slides on presentations
+* User story completion on track
+* Presentation completion on track
+* Wiki up to date
  
 
 
 **Today's Work**
 
-Ben - Complete wiki and work on the presentation
+Ben: 
+* complete wiki 
+* help with presentation 
 
-Sloan - Made the second screen on the website 
+Sloan: 
+* help with wiki
+* work on completing more user stories
+* work on presentation
 
-Both - Finished two user stories
-
+Both: 
+* Practiced demo commercial 
 
 **Sprint Backlog:**
 
