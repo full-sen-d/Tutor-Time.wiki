@@ -12,6 +12,7 @@ None
 **Agenda:**
 
 * Have Stand up meeting
+* Continue work on various assignments
 
 Ben:
 
