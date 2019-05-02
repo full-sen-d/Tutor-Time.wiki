@@ -12,16 +12,6 @@ None
 
 - Talked and partners agreed that Ben will work on more code while keeping his usual roles to help Sloan.
 
-Sloan:
-
- - Code and User Stories 
-
-Ben: 
-
-- Wiki 
-
-- Presentations
-
 Both - Website
 
 **Stand UP Meeting **
