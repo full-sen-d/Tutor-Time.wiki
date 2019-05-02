@@ -16,7 +16,7 @@ None
 * Delegate tasks
 * Discuss what we will do this week 
 
-**Status Report**
+**Today's Goals**
 * Ben
   * Finished making burndown chart
   * Complete creating user stories
