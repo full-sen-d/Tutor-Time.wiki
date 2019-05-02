@@ -19,7 +19,7 @@ Ben:
 
 Sloan:
 
- * Continue work on CSS
+ * work on individual subject chat forums
  
 
 Both 
