@@ -16,10 +16,7 @@ Sloan
 
 - Improve Wiki
 
- **Today's Goals**
-
-
-**Stand UP Meeting**
+**Stand uP Meeting**
 
 ![](https://i.postimg.cc/6qjFVjgY/IMG-7143.jpg) 
 
