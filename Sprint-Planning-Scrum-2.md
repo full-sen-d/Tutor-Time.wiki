@@ -22,4 +22,4 @@ None
 
 **Stand up meeting:**
 
-![](https://i.postimg.cc/bwfZFnBr/Photo-on-2019-04-08-at-12-15-PM-1.jpg)
+https://i.postimg.cc/5ytWNfND/IMG-0004.jpg
