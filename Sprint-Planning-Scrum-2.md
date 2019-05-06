@@ -1,18 +1,18 @@
-Welcome to the Sprint Commercial 
+**Welcome to the Sprint Commercial**
 
-Attendees:
+**Attendees:**
 
 Ben
 
 Liam 
 
-Absent:
+**Absent:**
 
 None 
 
 ![](https://i.postimg.cc/9MRZZhkq/Go-Team.gif)
 
-Agenda: 
+**Agenda:**
 
 - Work on improving code
 
@@ -20,6 +20,6 @@ Agenda:
 
 - Discuss what will be done over sprint 2
 
-Stand up meeting: 
+**Stand up meeting:**
 
 ![](https://i.postimg.cc/bwfZFnBr/Photo-on-2019-04-08-at-12-15-PM-1.jpg)
