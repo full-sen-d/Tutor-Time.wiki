@@ -22,4 +22,4 @@ None
 
 **Stand up meeting:**
 
-https://i.postimg.cc/5ytWNfND/IMG-0004.jpg
+![](https://i.postimg.cc/5ytWNfND/IMG-0004.jpg)
