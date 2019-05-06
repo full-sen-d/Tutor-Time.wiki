@@ -1,10 +1,10 @@
-**Attendees: **
+**Attendees:**
 
 Ben 
 
 Sloan
 
-**Absent: **
+**Absent:**
 
 None
 
