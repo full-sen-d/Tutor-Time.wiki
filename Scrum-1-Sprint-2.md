@@ -1,14 +1,14 @@
-Attendees: 
+**Attendees: **
 
 Ben 
 
 Sloan
 
-Absent: 
+**Absent: **
 
 None
 
-Agenda:
+**Agenda:**
 
 Ben:
 
@@ -26,12 +26,12 @@ Sloan:
 
 - Enhance Code
 
-Stand Up Meeting:
+**Stand Up Meeting:**
 
 ![](https://i.postimg.cc/3JWv4pkb/IMG-0023.jpg)
 
 
-Today's Goals
+**Today's Goals**
 
 - Create ideas for demo and discuss if there should be a demo commercial
 
@@ -39,7 +39,7 @@ Today's Goals
 
 - Improve Wiki 
 
-Burndown Chart
+**Burndown Chart**
 (ADD LATER)
 
 
