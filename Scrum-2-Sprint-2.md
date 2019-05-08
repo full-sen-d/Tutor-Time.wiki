@@ -1,20 +1,20 @@
-Attendees: 
+**Attendees:**
 
 Ben 
 
 Sloan
 
-Absent: 
+**Absent:**
 
 None
 
-Agenda: 
+**Agenda:**
 
 Ben:        
 
 - Update User Stories 
 
-- Wiki 
+**- Wiki**
 
 - Burndown Chart 
 
@@ -22,7 +22,7 @@ Ben:
 
 - Work on Private Messaging Code
 
-Sloan: 
+**Sloan:**
 
 - Fix Bugs
 
@@ -34,7 +34,7 @@ Sloan:
 
 - Work on Design of Website
 
-Both: 
+**Both:**
 
 - Work on Demo Commercial
 
@@ -42,7 +42,7 @@ Stand Up Meeting:
 
 Today's Goal:
 
-Ben - 
+**Ben:**
 
 - Finish Reply and Message Code
 
@@ -50,7 +50,7 @@ Ben -
 
 - Make Wiki's Better
 
-Sloan:
+**Sloan:**
 
 - Make Navigation Bar 
 
@@ -58,6 +58,6 @@ Sloan:
 
 - Clean up Website
 
-Stand up Meeting 
+**Stand up Meeting**
 
 ![](https://i.postimg.cc/KYZJFB55/IMG-0043.jpg)
