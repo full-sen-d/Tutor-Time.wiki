@@ -1,4 +1,4 @@
-**Welcome to the Sprint Commercial**
+**Welcome to Sprint 2**
 
 **Attendees:**
 
