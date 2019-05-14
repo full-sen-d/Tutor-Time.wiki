@@ -31,6 +31,12 @@ Ben: Scrum Master/Tester
 
 [Sprint Review](https://github.com/full-sen-d/Tutor-Time/wiki/Sprint-Review)
 
+[S.P 2 Scrum 1](https://github.com/full-sen-d/Tutor-Time/wiki/Scrum-1-Sprint-2)
+
+[S.P 2 Scrum 2 ](https://github.com/full-sen-d/Tutor-Time/wiki/Scrum-2-Sprint-2)
+
+[S.P 2 Scrum 3 ](https://github.com/full-sen-d/Tutor-Time/wiki/Scrum-3-Sprint-2)
+
 **Dates:**
 
 Sprint Planning: April 4, 2019
@@ -46,3 +52,11 @@ Scrum 4: April 16, 2019
 Scrum 5: April 18, 2019
 
 Scrum 6: April 24, 2019
+
+S.P 2 Scrum 1: May 6, 2019
+
+S.P 2 Scrum 2: May 8, 2019
+
+S.P 2 Scrum 3: May 14, 2019
+
+S.P 2 Scrum 4: May 16, 2019
