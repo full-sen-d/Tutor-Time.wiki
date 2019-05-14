@@ -14,7 +14,7 @@ Ben:
 
 - Update User Stories 
 
-**- Wiki**
+- Wiki
 
 - Burndown Chart 
 
