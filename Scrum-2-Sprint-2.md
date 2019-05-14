@@ -10,7 +10,7 @@ None
 
 **Agenda:**
 
-Ben:        
+**Ben:**
 
 - Update User Stories 
 
