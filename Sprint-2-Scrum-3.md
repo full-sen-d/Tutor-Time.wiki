@@ -18,7 +18,7 @@ Ben:
 
 - Complete user story 
 
-** Today's Goal:**
+**Today's Goal:**
 
 Ben:
 
