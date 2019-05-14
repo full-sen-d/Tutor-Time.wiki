@@ -1,12 +1,12 @@
-Attendees: 
+**Attendees:**
 
 Ben
 
-Absent:
+**Absent:**
 
 Sloan
 
-Agenda:
+**Agenda:**
 
 Ben:
 
@@ -18,7 +18,7 @@ Ben:
 
 - Complete user story 
 
-Todays Goal:
+** Today's Goal:**
 
 Ben:
 
@@ -30,8 +30,8 @@ Ben:
 
 - Work on private messaging code
 
-- Make progress on burndown chart
+- Make progress on the burndown chart
 
-Stand up Meeting:
+**Stand up Meeting:**
 
 ![](https://i.postimg.cc/k51j21Ln/IMG-0104.jpg)
