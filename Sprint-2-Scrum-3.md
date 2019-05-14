@@ -16,7 +16,21 @@ Ben:
 
 - Work on Wiki
 
-- Complete one user story 
+- Complete user story 
+
+Todays Goal:
+
+Ben:
+
+- Complete one user story
+
+- Complete Wiki Scrum 3 
+
+- Nearly complete reply code
+
+- Work on private messaging code
+
+- Make progress on burndown chart
 
 Stand up Meeting:
 
