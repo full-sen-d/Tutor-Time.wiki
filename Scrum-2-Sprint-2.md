@@ -62,4 +62,6 @@ Today's Goal:
 
 ![](https://i.postimg.cc/KYZJFB55/IMG-0043.jpg)
 
-Sprint Backlog (ADD Later)
+**Sprint Backlog (ADD Later)**
+
+Burndown Chart is posted on scrum 6 
