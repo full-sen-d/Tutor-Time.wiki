@@ -37,13 +37,6 @@ Sloan:
 
 **Today's Goals**
 
-Sloan:
-
-- Add more CSS design to homepage 
-
-- Improve code user bio
-
-- Work on private message
 
 Ben: 
 
@@ -52,3 +45,11 @@ Ben:
 - Finish wiki
 
 - Add to the burndown chart
+
+Sloan:
+
+- Add more CSS design to homepage 
+
+- Improve code user bio
+
+- Work on private message
