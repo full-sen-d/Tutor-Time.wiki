@@ -1,14 +1,14 @@
-**Attendees:**
+**Attendees**
 
 Ben 
 
 Sloan
 
-**Absent:**
+**Absent**
 
 None
 
-**Agenda:**
+**Agenda**
 
 Ben:
 
@@ -26,7 +26,7 @@ Sloan:
 
 - Enhance Code
 
-**Stand Up Meeting:**
+**Stand Up Meeting**
 
 ![](https://i.postimg.cc/3JWv4pkb/IMG-0023.jpg)
 
@@ -41,5 +41,3 @@ Sloan:
 
 **Burndown Chart**
 (ADD LATER)
-
-
