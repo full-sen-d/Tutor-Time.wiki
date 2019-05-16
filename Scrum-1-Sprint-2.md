@@ -20,7 +20,7 @@ Ben:
 
 Sloan: 
 
-- Sign in & sign ou code
+- Sign in & sign out code
 
 - User Stories
 
@@ -33,11 +33,21 @@ Sloan:
 
 **Today's Goals**
 
-- Create ideas for demo and discuss if there should be a demo commercial
+Ben:
 
-- Work on Code Together
+- Start Reply Code
 
-- Improve Wiki 
+- Start Private Message Code
+
+- Work on wiki
+
+Sloan: 
+
+- Improve sign in/out code
+
+- User Stories
+
+- Enhance overall code
 
 **Burndown Chart**
 (ADD LATER)
