@@ -1,16 +1,16 @@
-**Attendees:**
+**Attendees**
 
 Ben 
 
 Sloan
 
-**Absent:**
+**Absent**
 
 None
 
-**Agenda:**
+**Agenda**
 
-**Ben:**
+Ben:
 
 - Update User Stories 
 
@@ -22,7 +22,7 @@ None
 
 - Work on Private Messaging Code
 
-**Sloan:**
+Sloan:
 
 - Fix Bugs
 
@@ -34,15 +34,13 @@ None
 
 - Work on Design of Website
 
-**Both:**
+Both
 
-- Work on Demo Commercial
+- Work on Demo
 
-Stand Up Meeting:
+**Today's Goal**
 
-Today's Goal:
-
-**Ben:**
+Ben
 
 - Finish Reply and Message Code
 
@@ -50,7 +48,7 @@ Today's Goal:
 
 - Make Wiki's Better
 
-**Sloan:**
+Sloan:
 
 - Make Navigation Bar 
 
