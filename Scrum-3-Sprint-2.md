@@ -1,4 +1,4 @@
-**Attendees:**
+**Attendees**
 
 Ben
 
@@ -6,7 +6,7 @@ Ben
 
 Sloan
 
-**Agenda:**
+**Agenda**
 
 Ben:
 
@@ -18,7 +18,7 @@ Ben:
 
 - Complete user story 
 
-**Today's Goal:**
+**Today's Goal**
 
 Ben:
 
@@ -32,6 +32,6 @@ Ben:
 
 - Make progress on the burndown chart
 
-**Stand up Meeting:**
+**Stand up Meeting**
 
 ![](https://i.postimg.cc/k51j21Ln/IMG-0104.jpg)
