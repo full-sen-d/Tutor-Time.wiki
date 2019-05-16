@@ -38,6 +38,10 @@ Both
 
 - Work on Demo
 
+**Stand up Meeting**
+
+![](https://i.postimg.cc/KYZJFB55/IMG-0043.jpg)
+
 **Today's Goal**
 
 Ben
@@ -55,10 +59,6 @@ Sloan:
 - Work on Sign/Out Button 
 
 - Clean up Website
-
-**Stand up Meeting**
-
-![](https://i.postimg.cc/KYZJFB55/IMG-0043.jpg)
 
 **Sprint Backlog (ADD Later)**
 
