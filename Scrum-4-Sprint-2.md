@@ -1,14 +1,14 @@
-**Attendees:**
+**Attendees**
 
 Ben 
 
 Sloan 
 
-**Absent:**
+**Absent**
 
 None
 
-**Agenda:**
+**Agenda**
 
 _Note_
 
@@ -51,4 +51,4 @@ Ben:
 
 - Finish wiki
 
-- Add to burndown chart
+- Add to the burndown chart
