@@ -62,3 +62,5 @@ S.P 2 Scrum 3: May 14, 2019
 S.P 2 Scrum 4: May 16, 2019
 
 S.P 2 Scrum 5: May 21,2019
+
+S.P 2 Scrum 6: May 23, 2019
