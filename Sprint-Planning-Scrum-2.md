@@ -1,5 +1,10 @@
 **Welcome to Sprint 2**
 
+Burndown Chart (Added after Scrum 6)
+
+![](https://i.postimg.cc/63227kgY/Screen-Shot-2019-05-25-at-2-51-00-PM.png)
+
+
 **Attendees:**
 
 Ben
