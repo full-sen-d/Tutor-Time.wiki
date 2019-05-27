@@ -60,6 +60,7 @@ Sloan:
 
 - Clean up Website
 
-**Sprint Backlog (ADD Later)**
+**Sprint Backlog**
 
-Burndown Chart is posted on scrum 6 
+![](https://i.postimg.cc/766hFFqq/Screen-Shot-2019-05-26-at-9-48-05-PM.png)
+
