@@ -51,4 +51,4 @@ Sloan:
 
 **Sprint Backlog**
 
-![](https://i.postimg.cc/C1PBdFcZ/Screen-Shot-2019-05-26-at-9-47-41-PM.png)
+![](https://i.postimg.cc/Y9v7tkZq/Screen-Shot-2019-05-26-at-10-21-59-PM.png)
