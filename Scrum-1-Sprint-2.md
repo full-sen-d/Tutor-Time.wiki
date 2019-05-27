@@ -49,5 +49,6 @@ Sloan:
 
 - Enhance overall code
 
-**Burndown Chart**
-(ADD LATER)
+**Sprint Backlog**
+
+![](https://i.postimg.cc/C1PBdFcZ/Screen-Shot-2019-05-26-at-9-47-41-PM.png)
