@@ -59,6 +59,8 @@ Scrum 5: April 18, 2019
 
 Scrum 6: April 24, 2019
 
+S.P 2 Sprint Planning: May 2, 2019
+
 S.P 2 Scrum 1: May 6, 2019
 
 S.P 2 Scrum 2: May 8, 2019
